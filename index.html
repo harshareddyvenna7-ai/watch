@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ROYAL WATCHES — Calibre RW-01 Sovereign | Haute Horlogerie</title>
+    <meta
+      name="description"
+      content="Experience the Royal Watches Calibre RW-01 Sovereign. A million-dollar-class black-and-gold skeleton mechanical timepiece revealed through cinematic scrollytelling."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=JetBrains+Mono:wght@300;400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Luxury Preloader Curtain -->
+    <div id="preloader" class="preloader" aria-label="Loading Royal Watches Experience">
+      <div class="preloader-inner">
+        <div class="preloader-crest" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="56" height="56">
+            <circle cx="32" cy="32" r="29" fill="none" stroke="rgba(216,174,126,0.18)" stroke-width="1" />
+            <circle
+              id="preloader-ring"
+              cx="32"
+              cy="32"
+              r="29"
+              fill="none"
+              stroke="#d8ae7e"
+              stroke-width="1.25"
+              stroke-linecap="round"
+              stroke-dasharray="182.21"
+              stroke-dashoffset="182.21"
+            />
+            <polygon
+              points="32,14 38,24 48,20 44,34 20,34 16,20 26,24"
+              fill="none"
+              stroke="#d8ae7e"
+              stroke-width="1.2"
+              stroke-linejoin="round"
+            />
+            <line x1="21" y1="40" x2="43" y2="40" stroke="#d8ae7e" stroke-width="1.2" />
+            <circle cx="32" cy="46" r="1.8" fill="#9e1b32" />
+          </svg>
+        </div>
+        <div class="preloader-brand">ROYAL WATCHES</div>
+        <div class="preloader-subtitle">GENÈVE · CALIBRE RW-01</div>
+        <div class="preloader-progress-wrap">
+          <span id="preloader-percent" class="mono">00%</span>
+          <span class="preloader-dot"></span>
+          <span id="preloader-status" class="mono">CALIBRATING SEQUENCE</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Minimal Floating Top Navigation -->
+    <header id="top-nav" class="top-nav">
+      <a href="#top" class="brand-lockup" aria-label="Royal Watches Home">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="22" height="22">
+            <circle cx="14" cy="14" r="12.5" fill="none" stroke="currentColor" stroke-width="1" />
+            <polygon
+              points="14,6 17,11 22,9 20,16 8,16 6,9 11,11"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.05"
+              stroke-linejoin="round"
+            />
+            <line x1="9" y1="19.5" x2="19" y2="19.5" stroke="currentColor" stroke-width="1.05" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">ROYAL WATCHES</span>
+          <span class="brand-origin">GENÈVE</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Experience Chapters">
+        <button class="nav-link" data-scroll-target="0.03">I. Presence</button>
+        <button class="nav-link" data-scroll-target="0.24">II. Unsealing</button>
+        <button class="nav-link" data-scroll-target="0.46">III. Anatomy</button>
+        <button class="nav-link" data-scroll-target="0.82">IV. Reassembly</button>
+        <a href="#specifications" class="nav-link">Calibre</a>
+      </nav>
+
+      <button id="open-concierge-btn" class="cta-pill">
+        <span>Private Viewing</span>
+        <span class="cta-arrow" aria-hidden="true">↗</span>
+      </button>
+    </header>
+
+    <!-- Right-Side Horological Telemetry Rail -->
+    <aside id="telemetry-rail" class="telemetry-rail" aria-label="Scroll Chapter Indicator">
+      <div class="telemetry-readout">
+        <span id="telemetry-chapter" class="mono">01 / PRESENCE</span>
+        <span id="telemetry-frame" class="mono muted">FRM 001</span>
+      </div>
+      <div class="telemetry-track">
+        <div id="telemetry-fill" class="telemetry-fill"></div>
+        <button class="telemetry-pip active" data-scroll-target="0.02" title="I. Presence"></button>
+        <button class="telemetry-pip" data-scroll-target="0.22" title="II. The Unsealing"></button>
+        <button class="telemetry-pip" data-scroll-target="0.46" title="III. Mechanical Diagram"></button>
+        <button class="telemetry-pip" data-scroll-target="0.64" title="IV. Twin Escapement"></button>
+        <button class="telemetry-pip" data-scroll-target="0.83" title="V. Reassembly"></button>
+        <button class="telemetry-pip" data-scroll-target="0.96" title="VI. Sovereign Lock"></button>
+      </div>
+      <div class="telemetry-vph mono muted">28,800 VPH</div>
+    </aside>
+
+    <main id="top">
+      <!-- Pinned Scrollytelling Stage -->
+      <section id="scrolly-stage" class="scrolly-stage" aria-label="Calibre RW-01 Mechanical Reveal">
+        <div id="canvas-viewport" class="canvas-viewport">
+          <canvas id="watch-canvas"></canvas>
+
+          <!-- Subtle Studio Vignette & Radial Gold Dust Glow -->
+          <div class="stage-ambient-glow" aria-hidden="true"></div>
+          <div class="stage-vignette" aria-hidden="true"></div>
+
+          <!-- Interactive Mechanical Callouts (Synced to Exploded State) -->
+          <div id="mechanical-callouts" class="mechanical-callouts" aria-hidden="true">
+            <div class="callout" data-callout="crystal" style="--cx: 12%; --cy: 37%;">
+              <div class="callout-dot"></div>
+              <div class="callout-stem up"></div>
+              <div class="callout-card">
+                <span class="callout-index mono">01</span>
+                <span class="callout-title">Domed Sapphire</span>
+                <span class="callout-sub">1,800 Vickers · Dual AR Coating</span>
+              </div>
+            </div>
+
+            <div class="callout" data-callout="bezel" style="--cx: 24.5%; --cy: 25%;">
+              <div class="callout-dot"></div>
+              <div class="callout-stem up"></div>
+              <div class="callout-card">
+                <span class="callout-index mono">02</span>
+                <span class="callout-title">18K Rose Gold Bezel</span>
+                <span class="callout-sub">Hand-beveled Satin &amp; Mirror Polish</span>
+              </div>
+            </div>
+
+            <div class="callout" data-callout="skeleton" style="--cx: 34%; --cy: 67%;">
+              <div class="callout-dot"></div>
+              <div class="callout-stem"></div>
+              <div class="callout-card">
+                <span class="callout-index mono">03</span>
+                <span class="callout-title">Openworked Dial</span>
+                <span class="callout-sub">Black PVD Bridges · Gold Indices</span>
+              </div>
+            </div>
+
+            <div class="callout" data-callout="balance" style="--cx: 49.5%; --cy: 74%;">
+              <div class="callout-dot ruby"></div>
+              <div class="callout-stem"></div>
+              <div class="callout-card">
+                <span class="callout-index mono">04</span>
+                <span class="callout-title">Twin Balance Tourbillon</span>
+                <span class="callout-sub">4 Hz Differential Escapement</span>
+              </div>
+            </div>
+
+            <div class="callout" data-callout="gears" style="--cx: 43.5%; --cy: 24%;">
+              <div class="callout-dot ruby"></div>
+              <div class="callout-stem up"></div>
+              <div class="callout-card">
+                <span class="callout-index mono">05</span>
+                <span class="callout-title">47-Jewel Gear Train</span>
+                <span class="callout-sub">Rhodium Mainplate · Gold Wheels</span>
+              </div>
+            </div>
+
+            <div class="callout" data-callout="case" style="--cx: 85.5%; --cy: 33%;">
+              <div class="callout-dot"></div>
+              <div class="callout-stem up"></div>
+              <div class="callout-card">
+                <span class="callout-index mono">06</span>
+                <span class="callout-title">Obsidian Case &amp; Alligator</span>
+                <span class="callout-sub">DLC Titanium · Hand-Stitched Strap</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Synchronized Editorial Beats -->
+          <div id="editorial-beats" class="editorial-beats">
+            <!-- Beat 0: Hero Opening -->
+            <article class="beat beat-hero" data-beat="0">
+              <div class="beat-eyebrow mono">GENÈVE · EDITION LIMITÉE · 12 PIECES</div>
+              <h1 class="beat-hero-title">
+                <span>Sovereign</span>
+                <em>Mechanical</em>
+                <span>Architecture</span>
+              </h1>
+              <p class="beat-hero-sub">
+                Calibre RW-01. Sculpted from black DLC titanium, solid 18K rose gold, and 318
+                hand-finished horological components.
+              </p>
+              <div class="hero-specs-strip mono">
+                <span>41.5 MM</span>
+                <span class="sep">·</span>
+                <span>47 RUBIES</span>
+                <span class="sep">·</span>
+                <span>TWIN BALANCE</span>
+                <span class="sep">·</span>
+                <span>72H RESERVE</span>
+              </div>
+            </article>
+
+            <!-- Beat 1: Rotation -->
+            <article class="beat beat-left" data-beat="1">
+              <div class="beat-tag mono">CHAPTER I · PRESENCE</div>
+              <h2 class="beat-title">Light Sculpted Into Motion</h2>
+              <p class="beat-body">
+                Every bevelled lug and brushed gold chamfer catches the obsidian dark like liquid
+                amber—an unmistakable silhouette forged for collectors of the impossible.
+              </p>
+            </article>
+
+            <!-- Beat 2: Unsealing -->
+            <article class="beat beat-left" data-beat="2">
+              <div class="beat-tag mono">CHAPTER II · THE UNSEALING</div>
+              <h2 class="beat-title">Beyond the Sapphire Horizon</h2>
+              <p class="beat-body">
+                As the domed sapphire crystal and 18K rose-gold bezel part cleanly from the chassis,
+                the openworked architecture surrenders its innermost secret.
+              </p>
+            </article>
+
+            <!-- Beat 3: Exploded Diagram -->
+            <article class="beat beat-top-left" data-beat="3">
+              <div class="beat-tag mono">CHAPTER III · FLOATING ARCHITECTURE</div>
+              <h2 class="beat-title">318 Parts in Suspended Equilibrium</h2>
+              <p class="beat-body">
+                Six concentric planes of haute horlogerie—from anti-reflective crystal to hand-sewn
+                matte alligator leather—aligned to tolerances of two microns.
+              </p>
+            </article>
+
+            <!-- Beat 4: Twin Balance & Rubies -->
+            <article class="beat beat-bottom-left" data-beat="4">
+              <div class="beat-tag mono">CHAPTER IV · HEART OF THE CALIBRE</div>
+              <h2 class="beat-title">Twin Balance. Singular Beat.</h2>
+              <p class="beat-body">
+                Dual opposing balance wheels linked by a tourbillon-style differential average out
+                gravitational error, cradled in 47 synthetic rubies and twin mainspring barrels.
+              </p>
+            </article>
+
+            <!-- Beat 5: Reassembly -->
+            <article class="beat beat-right" data-beat="5">
+              <div class="beat-tag mono">CHAPTER V · PRECISION REASSEMBLY</div>
+              <h2 class="beat-title">Returning to Pure Form</h2>
+              <p class="beat-body">
+                Bridges lock, gold pinions mesh, and sapphire seals the vault once more. Mechanical
+                soul restored into effortless wrist presence.
+              </p>
+            </article>
+
+            <!-- Beat 6: Climax Lock -->
+            <article class="beat beat-climax" data-beat="6">
+              <div class="beat-tag mono">CALIBRE RW-01 · COMPLETE</div>
+              <h2 class="beat-title">Timeless. Sovereign. Royal.</h2>
+              <p class="beat-body">
+                Continue below to inspect every disassembled component in static detail and explore
+                private allocation.
+              </p>
+              <a href="#anatomy" class="climax-link mono">INSPECT EXPLODED ANATOMY ↓</a>
+            </article>
+          </div>
+
+          <!-- Initial Scroll Prompt -->
+          <div id="scroll-cue" class="scroll-cue">
+            <span class="mono">SCROLL TO DISASSEMBLE</span>
+            <div class="scroll-cue-line"><span></span></div>
+          </div>
+
+          <!-- Bottom Live Progress Scrub Strip -->
+          <div class="stage-footer-bar">
+            <div class="stage-footer-left mono">ROYAL WATCHES · RW-01</div>
+            <div class="stage-progress-track">
+              <div id="stage-progress-fill" class="stage-progress-fill"></div>
+            </div>
+            <div id="stage-phase-label" class="stage-footer-right mono">ASSEMBLED</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Static Exploded Anatomy Explorer -->
+      <section id="anatomy" class="anatomy-section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-eyebrow mono">INTERACTIVE BLUEPRINT · 7 ASSEMBLIES</span>
+            <h2 class="section-title">Anatomy of the <em>Sovereign</em></h2>
+            <p class="section-subtitle">
+              Select any precision node across the exploded Calibre RW-01 diagram to examine its
+              metallurgy, finishing, and mechanical function.
+            </p>
+          </div>
+
+          <div class="anatomy-grid">
+            <div class="anatomy-diagram-wrap">
+              <img
+                src="/royal_watches_exploded.png"
+                alt="Royal Watches Calibre RW-01 Exploded Mechanical Diagram"
+                class="anatomy-image"
+                loading="lazy"
+              />
+              <div id="anatomy-hotspots" class="anatomy-hotspots"></div>
+            </div>
+
+            <aside id="anatomy-inspector" class="anatomy-inspector" aria-live="polite">
+              <div class="inspector-top">
+                <span id="inspector-code" class="mono inspector-code">COMPONENT 04 / 07</span>
+                <span id="inspector-material" class="mono inspector-badge">18K GOLD &amp; RUBY</span>
+              </div>
+              <h3 id="inspector-title" class="inspector-title">Twin Balance &amp; Escapement</h3>
+              <p id="inspector-desc" class="inspector-desc"></p>
+              <div id="inspector-metrics" class="inspector-metrics"></div>
+              <div id="inspector-pills" class="inspector-pills"></div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Technical Specifications Bento Dossier -->
+      <section id="specifications" class="specs-section">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-eyebrow mono">HOROLOGICAL DOSSIER</span>
+            <h2 class="section-title">Calibre RW-01 <em>Specifications</em></h2>
+          </div>
+
+          <div id="specs-grid" class="specs-grid"></div>
+        </div>
+      </section>
+
+      <!-- Maison Craftsmanship Manifesto -->
+      <section id="maison" class="maison-section">
+        <div class="container maison-grid">
+          <div class="maison-left">
+            <span class="section-eyebrow mono">THE MAISON · GENÈVE</span>
+            <h2 class="section-title">
+              Built Not For Seasons, <br /><em>But For Centuries.</em>
+            </h2>
+          </div>
+          <div class="maison-right">
+            <p class="maison-lead">
+              Every Royal Watches Calibre RW-01 requires more than 1,100 hours of singular assembly
+              by one master watchmaker—from hand-beveled internal angles (<em>anglage</em>) that no
+              CNC mill can replicate, to black-polished tourbillon bridges.
+            </p>
+            <div class="maison-pillars">
+              <div class="pillar">
+                <span class="mono pillar-num">01</span>
+                <h4>Black Polish &amp; Anglage</h4>
+                <p>
+                  Every steel bridge is mirror-lapped on zinc plates with diamond paste until light
+                  either reflects purely or vanishes into absolute black.
+                </p>
+              </div>
+              <div class="pillar">
+                <span class="mono pillar-num">02</span>
+                <h4>Dual-Barrel Constant Force</h4>
+                <p>
+                  Twin series-coupled mainspring barrels sustain uniform amplitude across 72 hours,
+                  preventing isochronism drift as torque unwinds.
+                </p>
+              </div>
+              <div class="pillar">
+                <span class="mono pillar-num">03</span>
+                <h4>Twelve Pieces Worldwide</h4>
+                <p>
+                  Each Sovereign is individually numbered on the caseback ring and delivered solely
+                  by private appointment through our Geneva, London, Dubai, and Tokyo salons.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Private Allocation Finale -->
+      <section id="allocation" class="allocation-section">
+        <div class="container allocation-card">
+          <div class="allocation-glow" aria-hidden="true"></div>
+          <span class="section-eyebrow mono">BY PRIVATE ALLOCATION ONLY</span>
+          <h2 class="allocation-title">Acquire the <em>Calibre RW-01</em></h2>
+          <p class="allocation-copy">
+            Inquiries are reviewed directly by the Royal Watches Geneva Concierge. Reserve a
+            private salon viewing or request the full technical monograph.
+          </p>
+          <div class="allocation-actions">
+            <button id="allocation-cta-btn" class="btn-gold">Request Private Allocation</button>
+            <button id="replay-scroll-btn" class="btn-outline">Replay Mechanical Reveal ↑</button>
+          </div>
+          <div class="allocation-meta mono">
+            <span>LIST PRICE UPON APPLICATION</span>
+            <span class="sep">·</span>
+            <span>GENÈVE · LONDON · DUBAI · TOKYO · NEW YORK</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Minimal Luxury Footer -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span class="brand-name">ROYAL WATCHES</span>
+          <span class="mono muted">HAUTE HORLOGERIE GENÈVE</span>
+        </div>
+        <div class="footer-note mono muted">
+          CALIBRE RW-01 SOVEREIGN · SWISS MANUFACTURE · ALL RIGHTS RESERVED
+        </div>
+      </div>
+    </footer>
+
+    <!-- Private Viewing Concierge Modal -->
+    <div id="viewing-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-panel">
+        <button class="modal-close" data-close-modal aria-label="Close modal">✕</button>
+        <div id="modal-form-view">
+          <span class="section-eyebrow mono">CONCIERGE PRIVÉ · GENÈVE</span>
+          <h3 id="modal-title" class="modal-title">Private Viewing Request</h3>
+          <p class="modal-sub">
+            Select your preferred salon to arrange an intimate hands-on presentation of the Calibre
+            RW-01 Sovereign.
+          </p>
+
+          <form id="concierge-form" class="concierge-form">
+            <div class="form-row">
+              <label for="collector-name" class="mono">FULL NAME</label>
+              <input
+                id="collector-name"
+                type="text"
+                required
+                placeholder="e.g. Alexander Sterling"
+                autocomplete="name"
+              />
+            </div>
+
+            <div class="form-row">
+              <label for="collector-email" class="mono">PRIVATE EMAIL</label>
+              <input
+                id="collector-email"
+                type="email"
+                required
+                placeholder="collector@domain.com"
+                autocomplete="email"
+              />
+            </div>
+
+            <div class="form-row">
+              <label for="collector-salon" class="mono">PREFERRED SALON</label>
+              <select id="collector-salon">
+                <option value="Geneva — Rue du Rhône">Geneva — Rue du Rhône</option>
+                <option value="London — Mount Street">London — Mount Street</option>
+                <option value="Dubai — DIFC Private Lounge">Dubai — DIFC Private Lounge</option>
+                <option value="Tokyo — Ginza Flagship">Tokyo — Ginza Flagship</option>
+                <option value="New York — Fifth Avenue">New York — Fifth Avenue</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <label for="collector-notes" class="mono">COLLECTOR NOTES (OPTIONAL)</label>
+              <textarea
+                id="collector-notes"
+                rows="3"
+                placeholder="Preferred dates or bespoke engraving inquiry..."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn-gold full-width">Confirm Private Request</button>
+          </form>
+        </div>
+
+        <div id="modal-success-view" class="modal-success" hidden>
+          <div class="success-icon">✦</div>
+          <span class="section-eyebrow mono">DOSSIER REGISTERED</span>
+          <h3 class="modal-title">Your Concierge Awaits</h3>
+          <p id="modal-success-copy" class="modal-sub"></p>
+          <button class="btn-outline" data-close-modal>Return to Exhibition</button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
